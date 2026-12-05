@@ -24,12 +24,12 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "24.19.4",
-    "astro": "7.4.13",
-    "eslint": "10.15.0",
-    "eslint-plugin-astro": "3.2.1",
-    "globals": "17.14.0",
+    "astro": "7.4.14",
+    "eslint": "10.16.0",
+    "eslint-plugin-astro": "3.2.3",
+    "globals": "17.15.0",
     "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "tsx": "4.23.15",
@@ -39,6 +39,6 @@
     "yaml": "2.9.1"
   },
   "dependencies": {
-    "@astrojs/rss": "4.0.19"
+    "@astrojs/rss": "4.0.20"
   }
 }
